@@ -1,0 +1,377 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    background: hsla(28, 100%, 92%, 0.534);
+}
+
+/* Navbar */ 
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 200px;
+    background-color: #f1f1f1;
+}
+
+li a {
+    display: block;
+    color:#d6b69cbd;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+li a:hover {
+    background-color: #1b331d9e;
+    color: white;
+}
+
+
+.cinzel-uniquifier {
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.hidden {
+    display: none;
+}
+
+#navbar {
+    background-color: #f1f1f1;
+    padding: 1rem;
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 200px;
+    z-index: 100;
+}
+
+button {
+    margin: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #d6b69cbd;
+    border-color:#d6b69cbd;
+     font-family: "Cinzel", serif;
+}
+ 
+.carrusel {
+    display: flex;
+    overflow-x: scroll; 
+    flex-wrap: nowrap;
+    scroll-behavior: smooth;
+    position: absolute; 
+    top: 70px;          
+    left: 0;            
+    right: 0;          
+    z-index: 50;        
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    -ms-overflow-style: none; 
+    scrollbar-width: none; 
+}
+
+.elemento {
+    flex: 0 0 auto;
+    margin: 0px; 
+    background-color: bisque;
+    width: 300px; 
+    height: 300px;
+}
+
+.elemento img {
+    width: 100%;  
+    height: 100%; 
+    object-fit: cover; 
+    display: block; 
+}
+
+.title {
+    font-size: 7rem;
+    color: #243120d3;
+    font-family: 'Crimson Pro', serif;
+    font-weight: 500;
+    font-style: normal;
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 20rem; 
+    margin-bottom: -1.5rem; 
+}
+
+h2.subtitle { 
+    display: block; 
+    text-align: center; 
+    font-family: "Cinzel", serif; 
+    font-size: 1.5rem;
+    color: #9f836cbb; 
+    margin-top: 0.5rem; 
+    margin-bottom: 3rem;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+/*ESTILOS */
+input[type=text], select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+    color: #243120d3; 
+    background-color: #ffffff; 
+    border-radius: 4px;
+}
+
+input[type=submit] {
+    background-color: #243120d3; 
+    color: white; 
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: "Cinzel", serif; 
+    text-transform: uppercase;
+}
+
+input[type=submit]:hover {
+    background-color: #d6b69cbd; 
+    color: #243120d3;
+}
+
+
+.container {
+    border-radius: 8px;
+    background-color: hsla(28, 100%, 92%, 0.8); 
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    color: #243120d3; 
+    font-family: "Cinzel", serif;
+}
+
+.column {
+    float: left;
+    width: 50%;
+    margin-top: 6px;
+    padding: 20px;
+}
+
+
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+    .column, input[type=submit] {
+        width: 100%;
+        margin-top: 0;
+    }
+
+
+
+.logo {
+    height: 9rem;
+    width: 6rem;
+    transform: rotate(345deg);
+    display: block;
+    margin: 0 auto;
+    margin-top: -4rem; 
+}
+
+.banner {
+    width: 100vw;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    opacity: 20%;
+
+}
+
+
+
+@media (max-width: 1200px) {
+    .title {
+        font-size: 6rem;
+        margin-top: 15rem; 
+    }
+    .wavy-svg-subtitle {
+        top: 8rem; 
+    }
+    .svg-text-on-path {
+        font-size: 3vw; 
+    }
+}
+
+
+
+@media (max-width: 576px) {
+    .title {
+        font-size: 3rem;
+        margin-top: 6rem;
+    }
+    .wavy-svg-subtitle {
+        top: 2rem; 
+    }
+    .svg-text-on-path {
+        font-size: 7vw; /
+    }
+    .logo {
+        height: 6rem;
+        width: 4rem;
+        margin-top: -3rem; 
+    }
+}
+
+.categorias-grid-seccion {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 40px auto; 
+}
+
+.categorias-grid-contenedor {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+}
+
+.categoria-caja {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    text-decoration: none;
+    color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(42, 54, 28, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.categoria-caja:hover {
+    transform: scale(1.05);
+}
+
+
+.categoria-caja h3 {
+    z-index: 2;
+    font-family: "Cinzel", serif;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    text-shadow: 0 0 5px rgba(42, 54, 28, 0.15); 
+}
+
+
+.anillos {
+    background: linear-gradient(45deg, #1b331d61, #243120d3);
+}
+
+.dijes {
+    background: linear-gradient(45deg, #d6b69c81, #d6b69cbd);
+}
+
+.pulseras {
+    background: linear-gradient(45deg, #8b45137d, #a0522d); 
+}
+
+.aros {
+    background: linear-gradient(45deg, #c0c0c063, #a9a9a9); 
+}
+
+
+@media (max-width: 900px) {
+    .categorias-grid-contenedor {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 576px) {
+    .categorias-grid-contenedor {
+        grid-template-columns: 1fr; 
+}
+}
+
+
+/* --- Contenedores de la Rejilla --- */
+.categorias-grid-seccion {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.categorias-grid-contenedor {
+    display: grid;
+    /* Define la estructura de 4 columnas */
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+}
+
+/* --- ESTILO DE CADA CAJA DE CATEGORÍA --- */
+.categoria-caja {
+    display: block; 
+    position: relative; /* Clave para posicionar el texto H3 */
+    height: 180px; /* Altura de la caja (ajustar si es necesario) */
+    overflow: hidden; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    text-decoration: none;
+    color: white; /* Color del texto por defecto */
+    transition: transform 0.3s ease;
+}
+
+.categoria-caja:hover {
+    transform: scale(1.05);
+}
+
+.categoria-caja img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    transition: opacity 0.3s;
+}
+
+.categoria-caja h3 {
+    position: absolute; 
+    top: 0;
+    right: 0;
+    width: 45%; 
+    height: 100%;
+    background-color: rgba(36, 49, 32, 0.85); 
+    
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    font-family: "Cinzel", serif; 
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+    z-index: 10; 
+}
+
+
+@media (max-width: 900px) {
+    .categorias-grid-contenedor {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 576px) {
+    .categorias-grid-contenedor {
+        grid-template-columns: 1fr; /
+    }
+    .categoria-caja h3 {
+        width: 35%; 
+        font-size: 1rem;
+    }
+}
